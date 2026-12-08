@@ -412,6 +412,14 @@
         {
             "type": "minecraft:single",
             "resource": "minecraft:entity/zombie/husk"
+        },
+        {
+            "type": "minecraft:single",
+            "resource": "minecraft:entity/zombie/frostbite"
+        },
+        {
+            "type": "minecraft:single",
+            "resource": "minecraft:entity/zombie/frostbite_outer_layer"
         }
     ]
 }

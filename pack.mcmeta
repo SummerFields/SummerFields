@@ -1,9 +1,8 @@
 {
-    "pack": {
-        "datapack_format": 121.0,
-        "pack_format": 97.1,
-        "min_format": 84,
-        "max_format": 97.1,
-        "description": "26.x SummerFields"
-    }
+	"pack": {
+		"datapack_format": 129,
+		"min_format": 104,
+		"max_format": [ 105, 1 ],
+		"description": "26.x SummerFields"
+	}
 }

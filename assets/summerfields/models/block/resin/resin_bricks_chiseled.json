@@ -1,9 +1,12 @@
 {
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
 	"parent": "minecraft:block/block",
 	"textures": {
+		"antixray": "block/white_concrete_powder",
 		"particle": "summerfields:block/resin/resin_bricks",
 		"side": "summerfields:block/resin/resin_bricks",
-		"shell": "minecraft:block/chiseled_resin_bricks"
+		"shell": "block/chiseled_resin_bricks"
 	},
 	"elements": [
 		{
@@ -256,15 +259,28 @@
 			}
 		},
 		{
+			"from": [0, 16, 0],
+			"to": [16, 0, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#antixray"}
+			}
+		},
+		{
 			"from": [0, 0, 0],
 			"to": [16, 16, 16],
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "texture": "#shell"},
-				"east": {"uv": [0, 0, 16, 16], "texture": "#shell"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#shell"},
-				"west": {"uv": [0, 0, 16, 16], "texture": "#shell"},
-				"up": {"uv": [0, 0, 16, 16], "texture": "#shell"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#shell"}
+				"north": {"uv": [0, 0, 16, 16], "texture": "#shell", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#shell", "cullface": "east"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#shell", "cullface": "south"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#shell", "cullface": "west"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#shell", "cullface": "up"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#shell", "cullface": "down"}
 			}
 		}
 	]

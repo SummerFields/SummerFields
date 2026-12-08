@@ -1557,6 +1557,81 @@
                         }
                     ]
                 }
+            },
+
+            {
+                "when": {
+                    "potion": "minecraft:freezing"
+                },
+                "model": {
+                    "type": "minecraft:composite",
+                    "models": [
+                        {
+                            "type": "minecraft:model",
+                            "model": "summerfields:item/potion/type/potion",
+                            "tints": [
+                                {
+                                    "type": "minecraft:potion",
+                                    "default": -13083194
+                                }
+                            ]
+                        },
+                        {
+                            "type": "minecraft:select",
+                            "property": "minecraft:display_context",
+                            "cases": [
+                                {
+                                    "when": ["fixed", "gui"],
+                                    "model": {
+                                        "type": "minecraft:model",
+                                        "model": "summerfields:item/potion/effect/freezing"
+                                    }
+                                }
+                            ],
+                            "fallback": {
+                                "type": "minecraft:model",
+                                "model": "summerfields:item/nothing"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "when": {
+                    "potion": "minecraft:long_freezing"
+                },
+                "model": {
+                    "type": "minecraft:composite",
+                    "models": [
+                        {
+                            "type": "minecraft:model",
+                            "model": "summerfields:item/potion/type/potion_long",
+                            "tints": [
+                                {
+                                    "type": "minecraft:potion",
+                                    "default": -13083194
+                                }
+                            ]
+                        },
+                        {
+                            "type": "minecraft:select",
+                            "property": "minecraft:display_context",
+                            "cases": [
+                                {
+                                    "when": ["fixed", "gui"],
+                                    "model": {
+                                        "type": "minecraft:model",
+                                        "model": "summerfields:item/potion/effect/freezing"
+                                    }
+                                }
+                            ],
+                            "fallback": {
+                                "type": "minecraft:model",
+                                "model": "summerfields:item/nothing"
+                            }
+                        }
+                    ]
+                }
             }
         ],
         "fallback": {

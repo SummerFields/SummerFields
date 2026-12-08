@@ -1,0 +1,76 @@
+{
+    "multipart": [
+        {
+            "when": {
+                "up": "true"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_post"
+            }
+        },
+        {
+            "when": {
+                "north": "low"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_north"
+            }
+        },
+        {
+            "when": {
+                "east": "low"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_east"
+            }
+        },
+        {
+            "when": {
+                "south": "low"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_south"
+            }
+        },
+        {
+            "when": {
+                "west": "low"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_west"
+            }
+        },
+        {
+            "when": {
+                "north": "tall"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_north_tall"
+            }
+        },
+        {
+            "when": {
+                "east": "tall"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_east_tall"
+            }
+        },
+        {
+            "when": {
+                "south": "tall"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_south_tall"
+            }
+        },
+        {
+            "when": {
+                "west": "tall"
+            },
+            "apply": {
+                "model": "summerfields:block/ice_bricks/ice_brick_walls_west_tall"
+            }
+        }
+    ]
+}

@@ -1,20 +1,18 @@
 {
-    "parent": "minecraft:block/block",
-    "textures": {
-        "particle": "#side",
-        "side": "minecraft:block/resin_bricks"
-    },
-    "elements": [
-        {
-            "from": [0, 0, 16],
-            "to": [16, 16, 16],
-            "faces": {
-                "south": {
-                    "uv": [0, 0, 16, 16],
-                    "texture": "#side",
-                    "cullface": "south"
-                }
-            }
-        }
-    ]
+	"parent": "minecraft:block/block",
+	"textures": {
+		"antixray": "block/white_concrete_powder",
+		"particle": "block/resin_bricks",
+		"side": "block/resin_bricks"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 16],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "south"}
+			}
+		}
+	]
 }

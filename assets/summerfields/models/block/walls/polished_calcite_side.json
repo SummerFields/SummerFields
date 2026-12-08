@@ -1,0 +1,10 @@
+{
+    "parent": "summerfields:block/walls/template_side",
+    "textures": {
+        "particle": "#front",
+        "front": "minecraft:block/polished_calcite",
+        "top": "summerfields:block/walls/polished_calcite_top",
+        "innertop": "summerfields:block/walls/polished_calcite_inner_top",
+        "other": "summerfields:block/walls/polished_calcite_other"
+    }
+}

@@ -1,6 +1,7 @@
 {
 	"parent": "minecraft:block/block",
 	"textures": {
+		"antixray": "minecraft:block/white_concrete_powder",
 		"particle": "summerfields:block/resin/resin_bricks",
 		"side": "summerfields:block/resin/resin_bricks"
 	},
@@ -134,6 +135,18 @@
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, -10, 8]},
 			"faces": {
 				"down": {"uv": [4, 4, 8, 0], "texture": "#side", "cullface": "down"}
+			}
+		},
+		{
+			"from": [0, 5.5, 0],
+			"to": [16, 0, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 5.5, 0]},
+			"faces": {
+				"north": {"uv": [0, 10.5, 16, 16], "texture": "#antixray"},
+				"east": {"uv": [0, 10.5, 16, 16], "texture": "#antixray"},
+				"south": {"uv": [0, 10.5, 16, 16], "texture": "#antixray"},
+				"west": {"uv": [0, 10.5, 16, 16], "texture": "#antixray"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#antixray"}
 			}
 		}
 	]

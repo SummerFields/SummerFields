@@ -1,0 +1,12 @@
+{
+    "parent": "summerfields:block/stairs/template_stairs_inventory",
+    "textures": {
+	"right": "summerfields:block/stairs/polished_calcite_bricks_stair_right",
+	"left": "summerfields:block/stairs/polished_calcite_bricks_stair_left",
+	"straight": "summerfields:block/stairs/polished_calcite_bricks_stair_top_straight",
+	"front": "summerfields:block/stairs/polished_calcite_bricks_stair_front",
+	"back": "minecraft:block/polished_calcite_bricks",
+	"side": "minecraft:block/polished_calcite_bricks",
+        "particle": "#front"
+    }
+}

@@ -1,0 +1,18 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"antixray": "minecraft:block/white_concrete_powder",
+		"particle": "minecraft:block/packed_ice_bricks",
+		"side": "minecraft:block/packed_ice_bricks"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 16],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "south"}
+			}
+		}
+	]
+}

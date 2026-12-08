@@ -5,6 +5,26 @@ This changelog lists all notable updates and contributions for the SummerFields 
 
 ---
 
+Release 26.4
+
+  - by [lipki] (https://github.com/lipki)
+	- Brittle ice
+	- Snow Bricks
+	- Packed Ice Bricks
+	- Chiseled packed Ice
+	- Calcite Bricks
+	- Music disc Flurry
+	- Resin Bricks
+	- Ice Ball
+	- Ice Crystal
+	- Icicle
+	- Freezing
+	- Frostbite
+	- Jukebox
+	- Menu friends
+	- Snow Bricks
+	- New Diorite
+
 Release 26.3
 Redesigned the 16 base colors for a more consistent and harmonious palette.
 

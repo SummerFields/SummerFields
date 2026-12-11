@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "minecraft:block/brittle_ice_3"
-  }
+	"model": {
+		"type": "minecraft:model",
+		"model": "minecraft:block/brittle_ice_3"
+	}
 }

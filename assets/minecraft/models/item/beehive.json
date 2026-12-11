@@ -1,41 +1,41 @@
 {
-    "parent": "minecraft:block/beehive_empty",
-    "overrides": [
-        {
-            "predicate": {
-                "honey_level": 0
-            },
-            "model": "minecraft:block/beehive_empty"
-        },
-        {
-            "predicate": {
-                "honey_level": 1
-            },
-            "model": "summerfields:block/beenest/beehive_1"
-        },
-        {
-            "predicate": {
-                "honey_level": 2
-            },
-            "model": "summerfields:block/beenest/beehive_2"
-        },
-        {
-            "predicate": {
-                "honey_level": 3
-            },
-            "model": "summerfields:block/beenest/beehive_3"
-        },
-        {
-            "predicate": {
-                "honey_level": 4
-            },
-            "model": "summerfields:block/beenest/beehive_4"
-        },
-        {
-            "predicate": {
-                "honey_level": 5
-            },
-            "model": "summerfields:block/beenest/beehive_honey"
-        }
-    ]
+	"parent": "minecraft:block/beehive_empty",
+	"overrides": [
+		{
+			"predicate": {
+				"honey_level": 0
+			},
+			"model": "minecraft:block/beehive_empty"
+		},
+		{
+			"predicate": {
+				"honey_level": 1
+			},
+			"model": "summerfields:block/beenest/beehive_1"
+		},
+		{
+			"predicate": {
+				"honey_level": 2
+			},
+			"model": "summerfields:block/beenest/beehive_2"
+		},
+		{
+			"predicate": {
+				"honey_level": 3
+			},
+			"model": "summerfields:block/beenest/beehive_3"
+		},
+		{
+			"predicate": {
+				"honey_level": 4
+			},
+			"model": "summerfields:block/beenest/beehive_4"
+		},
+		{
+			"predicate": {
+				"honey_level": 5
+			},
+			"model": "summerfields:block/beenest/beehive_honey"
+		}
+	]
 }

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "summerfields:block/planks/birch_planks"
-        }
-    }
+	"variants": {
+		"": {
+			"model": "summerfields:block/planks/birch_planks"
+		}
+	}
 }

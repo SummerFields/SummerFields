@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:item/brewing_stand"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:item/brewing_stand"
+	}
 }

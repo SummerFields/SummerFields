@@ -1,21 +1,21 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/polished_calcite"
-            },
-            {
-                "model": "summerfields:block/polished/polished_calcite_2"
-            },
-            {
-                "model": "summerfields:block/polished/polished_calcite_3"
-            },
-            {
-                "model": "summerfields:block/polished/polished_calcite_4"
-            },
-            {
-                "model": "summerfields:block/polished/polished_calcite_5"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/polished_calcite"
+			},
+			{
+				"model": "summerfields:block/polished/polished_calcite_2"
+			},
+			{
+				"model": "summerfields:block/polished/polished_calcite_3"
+			},
+			{
+				"model": "summerfields:block/polished/polished_calcite_4"
+			},
+			{
+				"model": "summerfields:block/polished/polished_calcite_5"
+			}
+		]
+	}
 }

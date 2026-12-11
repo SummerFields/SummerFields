@@ -1,8 +1,8 @@
 {
-    "parent": "summerfields:block/potable/template_flower_cross",
-    "textures": {
-        "particle": "#side",
-        "side": "summerfields:block/potable/brown_mushroom_branch_1",
-        "branch": "minecraft:block/brown_mushroom"
-    }
+	"parent": "summerfields:block/potable/template_flower_cross",
+	"textures": {
+		"particle": "#side",
+		"side": "summerfields:block/potable/brown_mushroom_branch_1",
+		"branch": "minecraft:block/brown_mushroom"
+	}
 }

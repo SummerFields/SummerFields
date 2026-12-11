@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/walls/prismarine_inventory"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/walls/prismarine_inventory"
+	}
 }

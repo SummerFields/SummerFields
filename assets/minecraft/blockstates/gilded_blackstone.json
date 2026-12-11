@@ -1,15 +1,15 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "summerfields:block/ore/gilded_blackstone_1"
-            },
-            {
-                "model": "summerfields:block/ore/gilded_blackstone_2"
-            },
-            {
-                "model": "summerfields:block/ore/gilded_blackstone_3"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "summerfields:block/ore/gilded_blackstone_1"
+			},
+			{
+				"model": "summerfields:block/ore/gilded_blackstone_2"
+			},
+			{
+				"model": "summerfields:block/ore/gilded_blackstone_3"
+			}
+		]
+	}
 }

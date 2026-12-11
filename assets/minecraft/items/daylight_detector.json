@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/daylight/daylight_detector"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/daylight/daylight_detector"
+	}
 }

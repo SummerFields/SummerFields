@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:item/spawn_egg/shape_nautilus",
-    "textures": {
-        "particle": "#layer0",
-        "layer0": "minecraft:entity/nautilus/zombie_nautilus"
-    }
+	"parent": "summerfields:item/spawn_egg/shape_nautilus",
+	"textures": {
+		"particle": "#layer0",
+		"layer0": "minecraft:entity/nautilus/zombie_nautilus"
+	}
 }

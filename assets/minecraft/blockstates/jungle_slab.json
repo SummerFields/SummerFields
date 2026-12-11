@@ -1,13 +1,13 @@
 {
-    "variants": {
-        "type=bottom": {
-            "model": "summerfields:block/slabs/jungle_slab_bottom"
-        },
-        "type=top": {
-            "model": "summerfields:block/slabs/jungle_slab_top"
-        },
-        "type=double": {
-            "model": "summerfields:block/planks/jungle_planks"
-        }
-    }
+	"variants": {
+		"type=bottom": {
+			"model": "summerfields:block/slabs/jungle_slab_bottom"
+		},
+		"type=top": {
+			"model": "summerfields:block/slabs/jungle_slab_top"
+		},
+		"type=double": {
+			"model": "summerfields:block/planks/jungle_planks"
+		}
+	}
 }

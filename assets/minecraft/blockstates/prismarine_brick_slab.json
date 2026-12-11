@@ -1,13 +1,13 @@
 {
-    "variants": {
-        "type=bottom": {
-            "model": "summerfields:block/slabs/prismarine_brick_slab_bottom"
-        },
-        "type=double": {
-            "model": "summerfields:block/bricks/prismarine_bricks_1"
-        },
-        "type=top": {
-            "model": "summerfields:block/slabs/prismarine_brick_slab_top"
-        }
-    }
+	"variants": {
+		"type=bottom": {
+			"model": "summerfields:block/slabs/prismarine_brick_slab_bottom"
+		},
+		"type=double": {
+			"model": "summerfields:block/bricks/prismarine_bricks_1"
+		},
+		"type=top": {
+			"model": "summerfields:block/slabs/prismarine_brick_slab_top"
+		}
+	}
 }

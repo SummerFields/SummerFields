@@ -1,12 +1,12 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/coarse_dirt"
-            },
-            {
-                "model": "summerfields:block/coarse_dirt/coarse_dirt1"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/coarse_dirt"
+			},
+			{
+				"model": "summerfields:block/coarse_dirt/coarse_dirt1"
+			}
+		]
+	}
 }

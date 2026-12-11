@@ -1,36 +1,36 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/dirt"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt1"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt2"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt3"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt4"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt5"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt6"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt7"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt8"
-            },
-            {
-                "model": "summerfields:block/dirt/dirt9"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/dirt"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt1"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt2"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt3"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt4"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt5"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt6"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt7"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt8"
+			},
+			{
+				"model": "summerfields:block/dirt/dirt9"
+			}
+		]
+	}
 }

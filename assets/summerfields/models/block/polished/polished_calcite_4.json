@@ -1,9 +1,9 @@
 {
-    "parent": "summerfields:block/polished/base_4",
-    "textures": {
-        "one": "summerfields:block/polished/polished_calcite_2",
-        "two": "summerfields:block/polished/polished_calcite_3",
-        "three": "summerfields:block/polished/polished_calcite_4",
-        "for": "summerfields:block/polished/polished_calcite_5"
-    }
+	"parent": "summerfields:block/polished/base_4",
+	"textures": {
+		"one": "summerfields:block/polished/polished_calcite_2",
+		"two": "summerfields:block/polished/polished_calcite_3",
+		"three": "summerfields:block/polished/polished_calcite_4",
+		"for": "summerfields:block/polished/polished_calcite_5"
+	}
 }

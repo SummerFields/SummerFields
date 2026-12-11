@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:item/armor/template_leggings",
-    "textures": {
-        "layer0": "minecraft:item/netherite_leggings",
-        "layer2": "minecraft:trims/items/leggings_trim_lapis"
-    }
+	"parent": "summerfields:item/armor/template_leggings",
+	"textures": {
+		"layer0": "minecraft:item/netherite_leggings",
+		"layer2": "minecraft:trims/items/leggings_trim_lapis"
+	}
 }

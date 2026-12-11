@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "summerfields:block/bricks/cobblestone"
-        }
-    }
+	"variants": {
+		"": {
+			"model": "summerfields:block/bricks/cobblestone"
+		}
+	}
 }

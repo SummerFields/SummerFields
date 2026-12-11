@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/potable/azalea/azalea"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/potable/azalea/azalea"
+	}
 }

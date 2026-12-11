@@ -1,9 +1,9 @@
 {
-    "multipart": [
-        {
-            "apply": {
-                "model": "minecraft:block/note_block"
-            }
-        }
-    ]
+	"multipart": [
+		{
+			"apply": {
+				"model": "minecraft:block/note_block"
+			}
+		}
+	]
 }

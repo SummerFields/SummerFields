@@ -1,21 +1,21 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/polished_diorite"
-            },
-            {
-                "model": "summerfields:block/polished/polished_diorite_2"
-            },
-            {
-                "model": "summerfields:block/polished/polished_diorite_3"
-            },
-            {
-                "model": "summerfields:block/polished/polished_diorite_4"
-            },
-            {
-                "model": "summerfields:block/polished/polished_diorite_5"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/polished_diorite"
+			},
+			{
+				"model": "summerfields:block/polished/polished_diorite_2"
+			},
+			{
+				"model": "summerfields:block/polished/polished_diorite_3"
+			},
+			{
+				"model": "summerfields:block/polished/polished_diorite_4"
+			},
+			{
+				"model": "summerfields:block/polished/polished_diorite_5"
+			}
+		]
+	}
 }

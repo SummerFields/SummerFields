@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/bricks/snow_bricks_1"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/bricks/snow_bricks_1"
+	}
 }

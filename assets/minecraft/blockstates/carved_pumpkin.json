@@ -1,19 +1,19 @@
 {
-    "variants": {
-        "facing=north": {
-            "model": "summerfields:block/pumpkin_melon/carved_pumpkin"
-        },
-        "facing=south": {
-            "model": "summerfields:block/pumpkin_melon/carved_pumpkin",
-            "y": 180
-        },
-        "facing=west": {
-            "model": "summerfields:block/pumpkin_melon/carved_pumpkin",
-            "y": 270
-        },
-        "facing=east": {
-            "model": "summerfields:block/pumpkin_melon/carved_pumpkin",
-            "y": 90
-        }
-    }
+	"variants": {
+		"facing=north": {
+			"model": "summerfields:block/pumpkin_melon/carved_pumpkin"
+		},
+		"facing=south": {
+			"model": "summerfields:block/pumpkin_melon/carved_pumpkin",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "summerfields:block/pumpkin_melon/carved_pumpkin",
+			"y": 270
+		},
+		"facing=east": {
+			"model": "summerfields:block/pumpkin_melon/carved_pumpkin",
+			"y": 90
+		}
+	}
 }

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "summerfields:block/planks/dark_oak_planks"
-        }
-    }
+	"variants": {
+		"": {
+			"model": "summerfields:block/planks/dark_oak_planks"
+		}
+	}
 }

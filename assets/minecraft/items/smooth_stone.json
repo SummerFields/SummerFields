@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/bricks/smooth_stone_1"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/bricks/smooth_stone_1"
+	}
 }

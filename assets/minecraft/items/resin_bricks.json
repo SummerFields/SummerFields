@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/resin/resin_bricks_inventory"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/resin/resin_bricks_inventory"
+	}
 }

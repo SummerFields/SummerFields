@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:block/bars/template_copper_bars_post",
-    "textures": {
-        "particle": "block/oxidized_copper_bars",
-        "edge": "block/oxidized_copper_bars"
-    }
+	"parent": "summerfields:block/bars/template_copper_bars_post",
+	"textures": {
+		"particle": "minecraft:block/oxidized_copper_bars",
+		"edge": "minecraft:block/oxidized_copper_bars"
+	}
 }

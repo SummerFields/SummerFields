@@ -1,20 +1,20 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "summerfields:block/sculk/sculk"
-            },
-            {
-                "model": "summerfields:block/sculk/sculk_mirrored"
-            },
-            {
-                "model": "summerfields:block/sculk/sculk",
-                "y": 180
-            },
-            {
-                "model": "summerfields:block/sculk/sculk_mirrored",
-                "y": 180
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "summerfields:block/sculk/sculk"
+			},
+			{
+				"model": "summerfields:block/sculk/sculk_mirrored"
+			},
+			{
+				"model": "summerfields:block/sculk/sculk",
+				"y": 180
+			},
+			{
+				"model": "summerfields:block/sculk/sculk_mirrored",
+				"y": 180
+			}
+		]
+	}
 }

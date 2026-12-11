@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "summerfields:block/vine/weeping_vines_plant"
-        }
-    }
+	"variants": {
+		"": {
+			"model": "summerfields:block/vine/weeping_vines_plant"
+		}
+	}
 }

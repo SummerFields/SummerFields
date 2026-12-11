@@ -1,9 +1,13 @@
 {
-    "parent": "summerfields:block/pumpkin_melon/pumpkin",
-    "display": {
-        "gui": {
-            "rotation": [30, 45, 0],
-            "scale": [0.6, 0.6, 0.6]
-        }
-    }
+	"parent": "summerfields:block/pumpkin_melon/pumpkin",
+	"display": {
+		"gui": {
+			"rotation": [ 30, 45, 0 ],
+			"scale": [
+				0.6,
+				0.6,
+				0.6
+			]
+		}
+	}
 }

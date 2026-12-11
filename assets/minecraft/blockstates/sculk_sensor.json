@@ -1,13 +1,13 @@
 {
-    "variants": {
-        "sculk_sensor_phase=active": {
-            "model": "summerfields:block/sculk/sculk_sensor_active"
-        },
-        "sculk_sensor_phase=cooldown": {
-            "model": "summerfields:block/sculk/sculk_sensor_active"
-        },
-        "sculk_sensor_phase=inactive": {
-            "model": "summerfields:block/sculk/sculk_sensor_inactive"
-        }
-    }
+	"variants": {
+		"sculk_sensor_phase=active": {
+			"model": "summerfields:block/sculk/sculk_sensor_active"
+		},
+		"sculk_sensor_phase=cooldown": {
+			"model": "summerfields:block/sculk/sculk_sensor_active"
+		},
+		"sculk_sensor_phase=inactive": {
+			"model": "summerfields:block/sculk/sculk_sensor_inactive"
+		}
+	}
 }

@@ -1,5 +1,5 @@
 {
-    "texture": {
-        "mipmap_strategy": "mean"
-    }
+	"texture": {
+		"mipmap_strategy": "mean"
+	}
 }

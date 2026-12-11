@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "summerfields:block/bricks/cobbled_deepslate"
-        }
-    }
+	"variants": {
+		"": {
+			"model": "summerfields:block/bricks/cobbled_deepslate"
+		}
+	}
 }

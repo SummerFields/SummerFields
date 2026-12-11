@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-                "model": "summerfields:block/ice_bricks/ice_chiseled"
+	"variants": {
+		"": {
+			"model": "summerfields:block/ice_bricks/ice_chiseled"
+		}
 	}
-    }
 }

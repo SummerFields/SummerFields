@@ -7,11 +7,18 @@
 	},
 	"elements": [
 		{
-			"from": [0, 0, 0],
-			"to": [16, 0, 16],
+			"from": [ 0, 0, 0 ],
+			"to": [ 16, 0, 16 ],
 			"faces": {
-				"up": {"uv": [0, 0, 0, 0], "texture": "#antixray"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#back", "cullface": "down"}
+				"up": {
+					"uv": [ 0, 0, 0, 0 ],
+					"texture": "#antixray"
+				},
+				"down": {
+					"uv": [ 0, 0, 16, 16 ],
+					"texture": "#back",
+					"cullface": "down"
+				}
 			}
 		}
 	]

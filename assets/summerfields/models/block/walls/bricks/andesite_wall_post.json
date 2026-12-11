@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:block/walls/bricks/template_wall_post",
-    "textures": {
-        "top": "minecraft:block/andesite",
-        "wall": "minecraft:block/andesite"
-    }
+	"parent": "summerfields:block/walls/bricks/template_wall_post",
+	"textures": {
+		"top": "minecraft:block/andesite",
+		"wall": "minecraft:block/andesite"
+	}
 }

@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "": {
-            "model": "summerfields:block/sugar_cane/sugar_cane"
-        }
-    }
+	"variants": {
+		"": {
+			"model": "summerfields:block/sugar_cane/sugar_cane"
+		}
+	}
 }

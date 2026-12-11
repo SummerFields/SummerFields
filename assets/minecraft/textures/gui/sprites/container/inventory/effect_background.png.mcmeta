@@ -1,15 +1,15 @@
 {
-    "gui": {
-        "scaling": {
-            "type": "nine_slice",
-            "width": 160,
-            "height": 32,
-            "border": {
-                "left": 26,
-                "top": 12,
-                "right": 13,
-                "bottom": 14
-            }
-        }
-    }
+	"gui": {
+		"scaling": {
+			"type": "nine_slice",
+			"width": 160,
+			"height": 32,
+			"border": {
+				"left": 26,
+				"top": 12,
+				"right": 13,
+				"bottom": 14
+			}
+		}
+	}
 }

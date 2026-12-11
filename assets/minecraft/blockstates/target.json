@@ -1,21 +1,21 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/target"
-            },
-            {
-                "model": "minecraft:block/target"
-            },
-            {
-                "model": "minecraft:block/target"
-            },
-            {
-                "model": "minecraft:block/target"
-            },
-            {
-                "model": "summerfields:block/target/target2"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/target"
+			},
+			{
+				"model": "minecraft:block/target"
+			},
+			{
+				"model": "minecraft:block/target"
+			},
+			{
+				"model": "minecraft:block/target"
+			},
+			{
+				"model": "summerfields:block/target/target2"
+			}
+		]
+	}
 }

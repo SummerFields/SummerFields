@@ -1,21 +1,21 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/polished_blackstone"
-            },
-            {
-                "model": "summerfields:block/polished/polished_blackstone_2"
-            },
-            {
-                "model": "summerfields:block/polished/polished_blackstone_3"
-            },
-            {
-                "model": "summerfields:block/polished/polished_blackstone_4"
-            },
-            {
-                "model": "summerfields:block/polished/polished_blackstone_5"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/polished_blackstone"
+			},
+			{
+				"model": "summerfields:block/polished/polished_blackstone_2"
+			},
+			{
+				"model": "summerfields:block/polished/polished_blackstone_3"
+			},
+			{
+				"model": "summerfields:block/polished/polished_blackstone_4"
+			},
+			{
+				"model": "summerfields:block/polished/polished_blackstone_5"
+			}
+		]
+	}
 }

@@ -1,15 +1,15 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/stone"
-            },
-            {
-                "model": "summerfields:block/stone/stone_1"
-            },
-            {
-                "model": "summerfields:block/stone/stone_2"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/stone"
+			},
+			{
+				"model": "summerfields:block/stone/stone_1"
+			},
+			{
+				"model": "summerfields:block/stone/stone_2"
+			}
+		]
+	}
 }

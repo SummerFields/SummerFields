@@ -1,22 +1,22 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "summerfields:block/potable/flowers_16/allium",
-                "y": 0
-            },
-            {
-                "model": "summerfields:block/potable/flowers_16/allium",
-                "y": 90
-            },
-            {
-                "model": "summerfields:block/potable/flowers_16/allium",
-                "y": 180
-            },
-            {
-                "model": "summerfields:block/potable/flowers_16/allium",
-                "y": 270
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "summerfields:block/potable/flowers_16/allium",
+				"y": 0
+			},
+			{
+				"model": "summerfields:block/potable/flowers_16/allium",
+				"y": 90
+			},
+			{
+				"model": "summerfields:block/potable/flowers_16/allium",
+				"y": 180
+			},
+			{
+				"model": "summerfields:block/potable/flowers_16/allium",
+				"y": 270
+			}
+		]
+	}
 }

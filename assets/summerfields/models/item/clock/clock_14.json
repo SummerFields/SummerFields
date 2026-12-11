@@ -1,5 +1,5 @@
 {
-	"parent":  "summerfields:item/clock/template_clock",
+	"parent": "summerfields:item/clock/template_clock",
 	"textures": {
 		"particle": "summerfields:item/clock/clock_14",
 		"back": "summerfields:item/clock/clock_back"

@@ -1,6 +1,6 @@
 {
-    "parent": "summerfields:block/planks/planks",
-    "textures": {
-        "all": "minecraft:block/crimson_planks"
-    }
+	"parent": "summerfields:block/planks/planks",
+	"textures": {
+		"all": "minecraft:block/crimson_planks"
+	}
 }

@@ -1,15 +1,15 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "summerfields:block/ore/gold_ore_1"
-            },
-            {
-                "model": "summerfields:block/ore/gold_ore_2"
-            },
-            {
-                "model": "summerfields:block/ore/gold_ore_3"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "summerfields:block/ore/gold_ore_1"
+			},
+			{
+				"model": "summerfields:block/ore/gold_ore_2"
+			},
+			{
+				"model": "summerfields:block/ore/gold_ore_3"
+			}
+		]
+	}
 }

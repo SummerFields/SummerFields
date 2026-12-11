@@ -1,120 +1,120 @@
 {
-    "multipart": [
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine"
-            },
-            "when": {
-                "north": "true"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine"
-            },
-            "when": {
-                "east": "false",
-                "north": "false",
-                "south": "false",
-                "up": "false",
-                "west": "false"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "y": 90
-            },
-            "when": {
-                "east": "true"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "y": 90
-            },
-            "when": {
-                "east": "false",
-                "north": "false",
-                "south": "false",
-                "up": "false",
-                "west": "false"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "y": 180
-            },
-            "when": {
-                "south": "true"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "y": 180
-            },
-            "when": {
-                "east": "false",
-                "north": "false",
-                "south": "false",
-                "up": "false",
-                "west": "false"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "y": 270
-            },
-            "when": {
-                "west": "true"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "y": 270
-            },
-            "when": {
-                "east": "false",
-                "north": "false",
-                "south": "false",
-                "up": "false",
-                "west": "false"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "x": 270
-            },
-            "when": {
-                "up": "true"
-            }
-        },
-        {
-            "apply": {
-                "model": "summerfields:block/vine/vine",
-                "uvlock": true,
-                "x": 270
-            },
-            "when": {
-                "east": "false",
-                "north": "false",
-                "south": "false",
-                "up": "false",
-                "west": "false"
-            }
-        }
-    ]
+	"multipart": [
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine"
+			},
+			"when": {
+				"north": "true"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine"
+			},
+			"when": {
+				"east": "false",
+				"north": "false",
+				"south": "false",
+				"up": "false",
+				"west": "false"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"y": 90
+			},
+			"when": {
+				"east": "true"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"y": 90
+			},
+			"when": {
+				"east": "false",
+				"north": "false",
+				"south": "false",
+				"up": "false",
+				"west": "false"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"y": 180
+			},
+			"when": {
+				"south": "true"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"y": 180
+			},
+			"when": {
+				"east": "false",
+				"north": "false",
+				"south": "false",
+				"up": "false",
+				"west": "false"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"y": 270
+			},
+			"when": {
+				"west": "true"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"y": 270
+			},
+			"when": {
+				"east": "false",
+				"north": "false",
+				"south": "false",
+				"up": "false",
+				"west": "false"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"x": 270
+			},
+			"when": {
+				"up": "true"
+			}
+		},
+		{
+			"apply": {
+				"model": "summerfields:block/vine/vine",
+				"uvlock": true,
+				"x": 270
+			},
+			"when": {
+				"east": "false",
+				"north": "false",
+				"south": "false",
+				"up": "false",
+				"west": "false"
+			}
+		}
+	]
 }

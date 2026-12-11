@@ -1,6 +1,6 @@
 {
-    "parent": "summerfields:block/leaves/template_vrac_leaves_1",
-    "textures": {
-        "particle": "summerfields:block/leaves/jungle_leaves"
-    }
+	"parent": "summerfields:block/leaves/template_vrac_leaves_1",
+	"textures": {
+		"particle": "summerfields:block/leaves/jungle_leaves"
+	}
 }

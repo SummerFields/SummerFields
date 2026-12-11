@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/slabs/red_sandstone_slab_bottom"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/slabs/red_sandstone_slab_bottom"
+	}
 }

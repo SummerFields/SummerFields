@@ -1,5 +1,5 @@
 {
-        "parent": "minecraft:block/block",
+	"parent": "minecraft:block/block",
 	"textures": {
 		"left": "summerfields:block/stairs/bamboo_stair_left",
 		"right": "summerfields:block/stairs/bamboo_stair_right",
@@ -9,30 +9,66 @@
 	},
 	"elements": [
 		{
-			"from": [0, 0, 0],
-			"to": [16, 8, 16],
+			"from": [ 0, 0, 0 ],
+			"to": [ 16, 8, 16 ],
 			"faces": {
-				"north": {"uv": [0, 8, 16, 16], "texture": "#left", "cullface": "north"},
-				"west": {"uv": [0, 8, 16, 16], "texture": "#right", "cullface": "west"},
-				"up": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#top_inner"}
+				"north": {
+					"uv": [ 0, 8, 16, 16 ],
+					"texture": "#left",
+					"cullface": "north"
+				},
+				"west": {
+					"uv": [ 0, 8, 16, 16 ],
+					"texture": "#right",
+					"cullface": "west"
+				},
+				"up": {
+					"uv": [ 0, 0, 16, 16 ],
+					"rotation": 90,
+					"texture": "#top_inner"
+				}
 			}
 		},
 		{
-			"from": [8, 8, 0],
-			"to": [16, 16, 16],
+			"from": [ 8, 8, 0 ],
+			"to": [ 16, 16, 16 ],
 			"faces": {
-				"north": {"uv": [0, 0, 8, 8], "texture": "#left", "cullface": "north"},
-				"west": {"uv": [0, 0, 16, 8], "texture": "#front"},
-				"up": {"uv": [0, 0, 16, 8], "rotation": 90, "texture": "#top_inner", "cullface": "up"}
+				"north": {
+					"uv": [ 0, 0, 8, 8 ],
+					"texture": "#left",
+					"cullface": "north"
+				},
+				"west": {
+					"uv": [ 0, 0, 16, 8 ],
+					"texture": "#front"
+				},
+				"up": {
+					"uv": [ 0, 0, 16, 8 ],
+					"rotation": 90,
+					"texture": "#top_inner",
+					"cullface": "up"
+				}
 			}
 		},
 		{
-			"from": [0, 8, 8],
-			"to": [8, 16, 16],
+			"from": [ 0, 8, 8 ],
+			"to": [ 8, 16, 16 ],
 			"faces": {
-				"north": {"uv": [8, 0, 16, 8], "texture": "#front"},
-				"west": {"uv": [8, 0, 16, 8], "texture": "#right", "cullface": "west"},
-				"up": {"uv": [16, 16, 8, 8], "rotation": 270, "texture": "#top_inner", "cullface": "up"}
+				"north": {
+					"uv": [ 8, 0, 16, 8 ],
+					"texture": "#front"
+				},
+				"west": {
+					"uv": [ 8, 0, 16, 8 ],
+					"texture": "#right",
+					"cullface": "west"
+				},
+				"up": {
+					"uv": [ 16, 16, 8, 8 ],
+					"rotation": 270,
+					"texture": "#top_inner",
+					"cullface": "up"
+				}
 			}
 		}
 	]

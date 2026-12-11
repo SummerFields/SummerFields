@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/ancient_debris/ancient_debris2"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/ancient_debris/ancient_debris2"
+	}
 }

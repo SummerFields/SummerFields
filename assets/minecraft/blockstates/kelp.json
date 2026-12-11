@@ -1,7 +1,7 @@
 {
-    "variants": {
-        "age=25": {
-            "model": "summerfields:block/kelp/kelp_flower"
-        }
-    }
+	"variants": {
+		"age=25": {
+			"model": "summerfields:block/kelp/kelp_flower"
+		}
+	}
 }

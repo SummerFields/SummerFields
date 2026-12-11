@@ -1,9 +1,9 @@
 {
-    "asset_id": "summerfieldsdp:entity/pig/temperate_pig_5",
-    "baby_asset_id": "minecraft:entity/pig/temperate_pig_baby",
-    "spawn_conditions": [
-        {
-            "priority": 1
-        }
-    ]
+	"asset_id": "summerfieldsdp:entity/pig/temperate_pig_5",
+	"baby_asset_id": "minecraft:entity/pig/temperate_pig_baby",
+	"spawn_conditions": [
+		{
+			"priority": 1
+		}
+	]
 }

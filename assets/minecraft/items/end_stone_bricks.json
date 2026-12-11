@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/bricks/end_stone_bricks"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/bricks/end_stone_bricks"
+	}
 }

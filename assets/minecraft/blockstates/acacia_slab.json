@@ -1,13 +1,13 @@
 {
-    "variants": {
-        "type=bottom": {
-            "model": "summerfields:block/slabs/acacia_slab_bottom"
-        },
-        "type=top": {
-            "model": "summerfields:block/slabs/acacia_slab_top"
-        },
-        "type=double": {
-            "model": "summerfields:block/planks/acacia_planks"
-        }
-    }
+	"variants": {
+		"type=bottom": {
+			"model": "summerfields:block/slabs/acacia_slab_bottom"
+		},
+		"type=top": {
+			"model": "summerfields:block/slabs/acacia_slab_top"
+		},
+		"type=double": {
+			"model": "summerfields:block/planks/acacia_planks"
+		}
+	}
 }

@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/bricks/prismarine_bricks_1"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/bricks/prismarine_bricks_1"
+	}
 }

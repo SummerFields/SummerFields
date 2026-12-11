@@ -1,12 +1,12 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/seagrass"
-            },
-            {
-                "model": "summerfields:block/seagrass/seagrass2"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/seagrass"
+			},
+			{
+				"model": "summerfields:block/seagrass/seagrass2"
+			}
+		]
+	}
 }

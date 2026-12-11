@@ -1,13 +1,13 @@
 {
-    "variants": {
-        "type=bottom": {
-            "model": "summerfields:block/slabs/exposed_cut_copper_slab_bottom"
-        },
-        "type=double": {
-            "model": "summerfields:block/slabs/exposed_cut_copper_slab_double"
-        },
-        "type=top": {
-            "model": "summerfields:block/slabs/exposed_cut_copper_slab_top"
-        }
-    }
+	"variants": {
+		"type=bottom": {
+			"model": "summerfields:block/slabs/exposed_cut_copper_slab_bottom"
+		},
+		"type=double": {
+			"model": "summerfields:block/slabs/exposed_cut_copper_slab_double"
+		},
+		"type=top": {
+			"model": "summerfields:block/slabs/exposed_cut_copper_slab_top"
+		}
+	}
 }

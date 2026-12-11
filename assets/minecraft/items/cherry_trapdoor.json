@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/trapdoor/cherry_trapdoor"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/trapdoor/cherry_trapdoor"
+	}
 }

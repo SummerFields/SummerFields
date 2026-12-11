@@ -1,14 +1,14 @@
 {
-    "model": {
-        "type": "minecraft:condition",
-        "property": "minecraft:broken",
-        "on_true": {
-            "type": "minecraft:model",
-            "model": "minecraft:item/elytra_broken"
-        },
-        "on_false": {
-            "type": "minecraft:model",
-            "model": "minecraft:item/elytra"
-        }
-    }
+	"model": {
+		"type": "minecraft:condition",
+		"property": "minecraft:broken",
+		"on_true": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/elytra_broken"
+		},
+		"on_false": {
+			"type": "minecraft:model",
+			"model": "minecraft:item/elytra"
+		}
+	}
 }

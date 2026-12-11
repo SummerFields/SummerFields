@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:block/potable/template_flower_pot_22-5",
-    "textures": {
-        "particle": "#side",
-        "side": "minecraft:block/closed_eyeblossom"
-    }
+	"parent": "summerfields:block/potable/template_flower_pot_22-5",
+	"textures": {
+		"particle": "#side",
+		"side": "minecraft:block/closed_eyeblossom"
+	}
 }

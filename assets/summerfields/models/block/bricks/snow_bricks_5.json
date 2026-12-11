@@ -1,7 +1,7 @@
 {
-    "parent": "minecraft:block/cube_column",
-    "textures": {
-        "end": "summerfields:block/bricks/snow_bricks_top_5",
-        "side": "minecraft:block/snow_bricks"
-    }
+	"parent": "minecraft:block/cube_column",
+	"textures": {
+		"end": "summerfields:block/bricks/snow_bricks_top_5",
+		"side": "minecraft:block/snow_bricks"
+	}
 }

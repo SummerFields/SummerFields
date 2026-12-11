@@ -1,10 +1,10 @@
 {
-    "variants": {
-        "hanging=false": {
-            "model": "summerfields:block/lantern/lantern"
-        },
-        "hanging=true": {
-            "model": "summerfields:block/lantern/lantern_hanging"
-        }
-    }
+	"variants": {
+		"hanging=false": {
+			"model": "summerfields:block/lantern/lantern"
+		},
+		"hanging=true": {
+			"model": "summerfields:block/lantern/lantern_hanging"
+		}
+	}
 }

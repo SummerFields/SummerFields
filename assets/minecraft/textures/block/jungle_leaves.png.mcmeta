@@ -1,5 +1,5 @@
 {
-  "texture": {
-      "mipmap_strategy": "dark_cutout"
-  }
+	"texture": {
+		"mipmap_strategy": "dark_cutout"
+	}
 }

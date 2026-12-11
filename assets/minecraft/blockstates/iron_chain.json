@@ -1,16 +1,16 @@
 {
-    "variants": {
-        "axis=x": {
-            "model": "summerfields:block/chain/iron_chain",
-            "x": 90,
-            "y": 90
-        },
-        "axis=y": {
-            "model": "summerfields:block/chain/iron_chain"
-        },
-        "axis=z": {
-            "model": "summerfields:block/chain/iron_chain",
-            "x": 90
-        }
-    }
+	"variants": {
+		"axis=x": {
+			"model": "summerfields:block/chain/iron_chain",
+			"x": 90,
+			"y": 90
+		},
+		"axis=y": {
+			"model": "summerfields:block/chain/iron_chain"
+		},
+		"axis=z": {
+			"model": "summerfields:block/chain/iron_chain",
+			"x": 90
+		}
+	}
 }

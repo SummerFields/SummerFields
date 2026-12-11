@@ -1,39 +1,39 @@
 {
-    "variants": {
-        "snowy=false": [
-            {
-                "model": "minecraft:block/mycelium"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium1"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium2"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium3"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium4"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium5"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium6"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium7"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium8"
-            },
-            {
-                "model": "summerfields:block/mycelium/mycelium9"
-            }
-        ],
-        "snowy=true": {
-            "model": "minecraft:block/grass_block_snow"
-        }
-    }
+	"variants": {
+		"snowy=false": [
+			{
+				"model": "minecraft:block/mycelium"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium1"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium2"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium3"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium4"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium5"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium6"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium7"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium8"
+			},
+			{
+				"model": "summerfields:block/mycelium/mycelium9"
+			}
+		],
+		"snowy=true": {
+			"model": "minecraft:block/grass_block_snow"
+		}
+	}
 }

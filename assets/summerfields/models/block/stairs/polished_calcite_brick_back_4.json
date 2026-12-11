@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:block/stairs/template_back_4",
-    "textures": {
-        "back": "summerfields:block/polished/polished_calcite_bricks_4",
-        "particle": "#back"
-    }
+	"parent": "summerfields:block/stairs/template_back_4",
+	"textures": {
+		"back": "summerfields:block/polished/polished_calcite_bricks_4",
+		"particle": "#back"
+	}
 }

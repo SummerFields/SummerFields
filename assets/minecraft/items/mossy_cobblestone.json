@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/bricks/mossy_cobblestone"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/bricks/mossy_cobblestone"
+	}
 }

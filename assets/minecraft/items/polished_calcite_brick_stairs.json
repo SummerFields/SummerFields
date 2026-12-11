@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/stairs/polished_calcite_brick_inventory"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/stairs/polished_calcite_brick_inventory"
+	}
 }

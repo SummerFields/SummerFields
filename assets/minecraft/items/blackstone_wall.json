@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/walls/blackstone_inventory"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/walls/blackstone_inventory"
+	}
 }

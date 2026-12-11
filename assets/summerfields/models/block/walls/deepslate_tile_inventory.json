@@ -1,9 +1,9 @@
 {
-    "parent": "summerfields:block/walls/template_inventory",
-    "textures": {
-        "front": "block/deepslate_tiles",
-        "top": "#front",
-        "innertop": "#front",
-        "other": "#front"
-    }
+	"parent": "summerfields:block/walls/template_inventory",
+	"textures": {
+		"front": "minecraft:block/deepslate_tiles",
+		"top": "#front",
+		"innertop": "#front",
+		"other": "#front"
+	}
 }

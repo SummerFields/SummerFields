@@ -1,12 +1,12 @@
 {
-    "parent": "summerfields:block/stairs/template_stairs_inventory",
-    "textures": {
-	"right": "summerfields:block/stairs/exposed_cut_copper_stair_right",
-	"left": "summerfields:block/stairs/exposed_cut_copper_stair_left",
-	"straight": "summerfields:block/stairs/exposed_cut_copper_stair_top_straight",
-	"front": "summerfields:block/stairs/exposed_cut_copper_stair_front",
-	"back": "minecraft:block/exposed_cut_copper",
-	"side": "minecraft:block/exposed_cut_copper",
-        "particle": "#front"
-    }
+	"parent": "summerfields:block/stairs/template_stairs_inventory",
+	"textures": {
+		"right": "summerfields:block/stairs/exposed_cut_copper_stair_right",
+		"left": "summerfields:block/stairs/exposed_cut_copper_stair_left",
+		"straight": "summerfields:block/stairs/exposed_cut_copper_stair_top_straight",
+		"front": "summerfields:block/stairs/exposed_cut_copper_stair_front",
+		"back": "minecraft:block/exposed_cut_copper",
+		"side": "minecraft:block/exposed_cut_copper",
+		"particle": "#front"
+	}
 }

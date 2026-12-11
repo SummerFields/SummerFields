@@ -1,28 +1,30 @@
 {
-    "model": {
-        "type": "minecraft:composite",
-        "models": [
-            {
-                "type": "minecraft:model",
-                "model": "summerfields:item/spawn_egg/pig_spawn_egg"
-            },
-            {
-                "type": "minecraft:select",
-                "property": "minecraft:display_context",
-                "cases": [
-                    {
-                        "when": ["gui"],
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "summerfields:item/spawn_egg/cage_passive"
-                        }
-                    }
-                ],
-                "fallback": {
-                    "type": "minecraft:model",
-                    "model": "summerfields:item/nothing"
-                }
-            }
-        ]
-    }
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "summerfields:item/spawn_egg/pig_spawn_egg"
+			},
+			{
+				"type": "minecraft:select",
+				"property": "minecraft:display_context",
+				"cases": [
+					{
+						"when": [
+							"gui"
+						],
+						"model": {
+							"type": "minecraft:model",
+							"model": "summerfields:item/spawn_egg/cage_passive"
+						}
+					}
+				],
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "summerfields:item/nothing"
+				}
+			}
+		]
+	}
 }

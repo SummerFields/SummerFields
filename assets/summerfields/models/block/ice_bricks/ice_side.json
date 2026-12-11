@@ -7,11 +7,18 @@
 	},
 	"elements": [
 		{
-			"from": [0, 0, 16],
-			"to": [16, 16, 16],
+			"from": [ 0, 0, 16 ],
+			"to": [ 16, 16, 16 ],
 			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "texture": "#antixray"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#side", "cullface": "south"}
+				"north": {
+					"uv": [ 0, 0, 16, 16 ],
+					"texture": "#antixray"
+				},
+				"south": {
+					"uv": [ 0, 0, 16, 16 ],
+					"texture": "#side",
+					"cullface": "south"
+				}
 			}
 		}
 	]

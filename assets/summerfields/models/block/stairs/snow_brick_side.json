@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:block/stairs/template_side",
-    "textures": {
-        "side": "minecraft:block/snow_bricks",
-        "particle": "#side"
-    }
+	"parent": "summerfields:block/stairs/template_side",
+	"textures": {
+		"side": "minecraft:block/snow_bricks",
+		"particle": "#side"
+	}
 }

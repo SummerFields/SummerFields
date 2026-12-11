@@ -1,6 +1,6 @@
 {
-    "parent": "minecraft:item/generated",
-    "textures": {
-        "layer0": "summerfields:item/potion/freezing"
-    }
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "summerfields:item/potion/freezing"
+	}
 }

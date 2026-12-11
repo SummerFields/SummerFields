@@ -1,21 +1,21 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/polished_deepslate"
-            },
-            {
-                "model": "summerfields:block/polished/polished_deepslate_2"
-            },
-            {
-                "model": "summerfields:block/polished/polished_deepslate_3"
-            },
-            {
-                "model": "summerfields:block/polished/polished_deepslate_4"
-            },
-            {
-                "model": "summerfields:block/polished/polished_deepslate_5"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/polished_deepslate"
+			},
+			{
+				"model": "summerfields:block/polished/polished_deepslate_2"
+			},
+			{
+				"model": "summerfields:block/polished/polished_deepslate_3"
+			},
+			{
+				"model": "summerfields:block/polished/polished_deepslate_4"
+			},
+			{
+				"model": "summerfields:block/polished/polished_deepslate_5"
+			}
+		]
+	}
 }

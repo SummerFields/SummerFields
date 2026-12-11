@@ -1,12 +1,12 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "summerfields:block/ancient_debris/ancient_debris"
-            },
-            {
-                "model": "summerfields:block/ancient_debris/ancient_debris2"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "summerfields:block/ancient_debris/ancient_debris"
+			},
+			{
+				"model": "summerfields:block/ancient_debris/ancient_debris2"
+			}
+		]
+	}
 }

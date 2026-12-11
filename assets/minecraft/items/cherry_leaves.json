@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:block/leaves/cherry/cherry_leaves_1"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:block/leaves/cherry/cherry_leaves_1"
+	}
 }

@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:item/armor/template_chestplate",
-    "textures": {
-        "layer0": "minecraft:item/chainmail_chestplate",
-        "layer2": "minecraft:trims/items/chestplate_trim_netherite"
-    }
+	"parent": "summerfields:item/armor/template_chestplate",
+	"textures": {
+		"layer0": "minecraft:item/chainmail_chestplate",
+		"layer2": "minecraft:trims/items/chestplate_trim_netherite"
+	}
 }

@@ -1,42 +1,42 @@
 {
-    "variants": {
-        "facing=north": [
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern"
-            },
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern1"
-            }
-        ],
-        "facing=south": [
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern",
-                "y": 180
-            },
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern1",
-                "y": 180
-            }
-        ],
-        "facing=west": [
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern",
-                "y": 270
-            },
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern1",
-                "y": 270
-            }
-        ],
-        "facing=east": [
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern",
-                "y": 90
-            },
-            {
-                "model": "summerfields:block/pumpkin_melon/jack_o_lantern1",
-                "y": 90
-            }
-        ]
-    }
+	"variants": {
+		"facing=north": [
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern"
+			},
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern1"
+			}
+		],
+		"facing=south": [
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern",
+				"y": 180
+			},
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern1",
+				"y": 180
+			}
+		],
+		"facing=west": [
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern",
+				"y": 270
+			},
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern1",
+				"y": 270
+			}
+		],
+		"facing=east": [
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern",
+				"y": 90
+			},
+			{
+				"model": "summerfields:block/pumpkin_melon/jack_o_lantern1",
+				"y": 90
+			}
+		]
+	}
 }

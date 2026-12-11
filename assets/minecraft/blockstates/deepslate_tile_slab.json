@@ -1,13 +1,13 @@
 {
-    "variants": {
-        "type=bottom": {
-            "model": "summerfields:block/slabs/deepslate_tile_slab_bottom"
-        },
-        "type=double": {
-            "model": "summerfields:block/bricks/deepslate_tiles_1"
-        },
-        "type=top": {
-            "model": "summerfields:block/slabs/deepslate_tile_slab_top"
-        }
-    }
+	"variants": {
+		"type=bottom": {
+			"model": "summerfields:block/slabs/deepslate_tile_slab_bottom"
+		},
+		"type=double": {
+			"model": "summerfields:block/bricks/deepslate_tiles_1"
+		},
+		"type=top": {
+			"model": "summerfields:block/slabs/deepslate_tile_slab_top"
+		}
+	}
 }

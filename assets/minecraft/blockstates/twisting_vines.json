@@ -1,12 +1,12 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "summerfields:block/vine/twisting_vines_1"
-            },
-            {
-                "model": "summerfields:block/vine/twisting_vines_2"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "summerfields:block/vine/twisting_vines_1"
+			},
+			{
+				"model": "summerfields:block/vine/twisting_vines_2"
+			}
+		]
+	}
 }

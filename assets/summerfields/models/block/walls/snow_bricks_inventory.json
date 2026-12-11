@@ -1,9 +1,9 @@
 {
-    "parent": "summerfields:block/walls/template_inventory",
-    "textures": {
-        "front": "minecraft:block/snow_bricks",
-        "top": "summerfields:block/bricks/snow_bricks_top_1",
-        "innertop": "summerfields:block/bricks/snow_bricks_top_1",
-        "other": "#front"
-    }
+	"parent": "summerfields:block/walls/template_inventory",
+	"textures": {
+		"front": "minecraft:block/snow_bricks",
+		"top": "summerfields:block/bricks/snow_bricks_top_1",
+		"innertop": "summerfields:block/bricks/snow_bricks_top_1",
+		"other": "#front"
+	}
 }

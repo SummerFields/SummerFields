@@ -1,6 +1,6 @@
 {
-    "model": {
-        "type": "minecraft:model",
-        "model": "summerfields:item/lantern/copper_lantern"
-    }
+	"model": {
+		"type": "minecraft:model",
+		"model": "summerfields:item/lantern/copper_lantern"
+	}
 }

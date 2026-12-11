@@ -1,7 +1,7 @@
 {
-    "parent": "summerfields:block/walls/bricks/template_wall_post",
-    "textures": {
-        "top": "summerfields:block/bricks/snow_bricks_top_1",
-        "wall": "minecraft:block/snow_bricks"
-    }
+	"parent": "summerfields:block/walls/bricks/template_wall_post",
+	"textures": {
+		"top": "summerfields:block/bricks/snow_bricks_top_1",
+		"wall": "minecraft:block/snow_bricks"
+	}
 }

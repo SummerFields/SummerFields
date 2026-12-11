@@ -1,26 +1,26 @@
 {
-    "multipart": [
-        {
-            "apply": [
-                {
-                    "model": "minecraft:block/flower_pot"
-                },
-                {
-                    "model": "summerfields:block/potable/pot/pot_0"
-                },
-                {
-                    "model": "summerfields:block/potable/pot/pot_1"
-                },
-                {
-                    "model": "summerfields:block/potable/pot/pot_2"
-                },
-                {
-                    "model": "summerfields:block/potable/pot/pot_3"
-                },
-                {
-                    "model": "summerfields:block/potable/pot/pot_4"
-                }
-            ]
-        }
-    ]
+	"multipart": [
+		{
+			"apply": [
+				{
+					"model": "minecraft:block/flower_pot"
+				},
+				{
+					"model": "summerfields:block/potable/pot/pot_0"
+				},
+				{
+					"model": "summerfields:block/potable/pot/pot_1"
+				},
+				{
+					"model": "summerfields:block/potable/pot/pot_2"
+				},
+				{
+					"model": "summerfields:block/potable/pot/pot_3"
+				},
+				{
+					"model": "summerfields:block/potable/pot/pot_4"
+				}
+			]
+		}
+	]
 }

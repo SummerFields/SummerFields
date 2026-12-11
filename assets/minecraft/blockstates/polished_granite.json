@@ -1,21 +1,21 @@
 {
-    "variants": {
-        "": [
-            {
-                "model": "minecraft:block/polished_granite"
-            },
-            {
-                "model": "summerfields:block/polished/polished_granite_2"
-            },
-            {
-                "model": "summerfields:block/polished/polished_granite_3"
-            },
-            {
-                "model": "summerfields:block/polished/polished_granite_4"
-            },
-            {
-                "model": "summerfields:block/polished/polished_granite_5"
-            }
-        ]
-    }
+	"variants": {
+		"": [
+			{
+				"model": "minecraft:block/polished_granite"
+			},
+			{
+				"model": "summerfields:block/polished/polished_granite_2"
+			},
+			{
+				"model": "summerfields:block/polished/polished_granite_3"
+			},
+			{
+				"model": "summerfields:block/polished/polished_granite_4"
+			},
+			{
+				"model": "summerfields:block/polished/polished_granite_5"
+			}
+		]
+	}
 }
